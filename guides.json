@@ -977,5 +977,161 @@
     "tags": [
       "overview"
     ]
+  },
+  {
+      "id": "59",
+      "title": "Get the Facts: Added Sugars",
+      "description": "Americans consume too much added sugar, which can contribute to weight gain, obesity, type 2 diabetes, and heart disease. The CDC presents national data on added sugar intake by age, race, and ethnicity, and explains how the Dietary Guidelines for Americans recommend limiting added sugar throughout the lifespan.",
+      "language": "en",
+      "estimatedReadingMinutes": 5,
+      "source": "CDC – Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/nutrition/php/data-research/added-sugars.html",
+      "author": null,
+      "habits": ["Sugar"],
+      "tags": ["overview", "risks", "effects", "trends"]
+  },
+  {
+      "id": "60",
+      "title": "Sugars Intake for Adults and Children (WHO Guideline)",
+      "description": "WHO's evidence-based guideline recommends reducing free sugar intake to less than 10% of total daily energy—and ideally below 5%—to reduce the risk of overweight, obesity, tooth decay, and noncommunicable diseases. Applies to all ages throughout the life course.",
+      "language": "en",
+      "estimatedReadingMinutes": 7,
+      "source": "World Health Organization (WHO)",
+      "url": "https://www.who.int/publications/i/item/9789241549028",
+      "author": null,
+      "habits": ["Sugar"],
+      "tags": ["overview", "risks", "prevention"]
+  },
+  {
+      "id": "61",
+      "title": "Achtung, Zucker! Warum sich der Verzicht lohnt",
+      "description": "Die Techniker Krankenkasse erklärt, warum ein Verzicht auf zugesetzten Zucker gesundheitlich sinnvoll ist. Zucker liefert Kalorien ohne Nährstoffe, fördert Übergewicht, Karies und erhöht das Risiko für Herz-Kreislauf-Erkrankungen. Die WHO empfiehlt, den Zuckerkonsum auf maximal 50 g pro Tag zu begrenzen.",
+      "language": "de",
+      "estimatedReadingMinutes": 6,
+      "source": "Techniker Krankenkasse (tk.de)",
+      "url": "https://www.tk.de/techniker/gesundheit-foerdern/gesunde-ernaehrung/uebergewicht-und-diaet/verzicht-auf-zucker-2163960",
+      "author": null,
+      "habits": ["Sugar"],
+      "tags": ["overview", "risks", "effects", "prevention"]
+  },
+  {
+      "id": "62",
+      "title": "Sucres dans l'alimentation",
+      "description": "L'Anses et le portail Santé.fr expliquent les différents types de sucres présents dans notre alimentation et leurs effets sur la santé. L'excès de sucre peut entraîner surpoids, obésité, diabète de type 2, maladies cardiovasculaires, certains cancers et caries dentaires. L'Anses recommande de ne pas dépasser 100 g de sucres par jour.",
+      "language": "fr",
+      "estimatedReadingMinutes": 7,
+      "source": "Santé.fr",
+      "url": "https://www.sante.fr/sucres-dans-lalimentation",
+      "author": null,
+      "habits": ["Sugar"],
+      "tags": ["overview", "risks", "effects", "prevention"]
+  },
+  {
+      "id": "63",
+      "title": "Azúcares añadidos: reducción y recomendaciones (AESAN)",
+      "description": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) informa sobre la estrategia europea y española de reducción de azúcares añadidos en alimentos y bebidas. El consumo excesivo se asocia con obesidad, diabetes tipo 2 y enfermedades cardiovasculares. Se detallan objetivos de reformulación y recomendaciones para consumidores.",
+      "language": "es",
+      "estimatedReadingMinutes": 6,
+      "source": "AESAN – Agencia Española de Seguridad Alimentaria y Nutrición",
+      "url": "https://www.aesan.gob.es/AECOSAN/web/nutricion/ampliacion/reduccion_azucares_anadidos.htm",
+      "author": null,
+      "habits": ["Sugar"],
+      "tags": ["overview", "risks", "prevention"]
+  },
+  {
+      "id": "64",
+      "title": "Consumo excessivo de açúcar pode causar graves problemas à saúde",
+      "description": "A Secretaria de Estado da Saúde do Espírito Santo alerta sobre os riscos do consumo excessivo de açúcar, associado à obesidade, diabetes, hipertensão e doenças cardiovasculares. O açúcar estimula a produção de serotonina, podendo causar dependência. A recomendação é consumir com moderação, priorizando fontes naturais.",
+      "language": "pt",
+      "estimatedReadingMinutes": 5,
+      "source": "SESA – Secretaria de Estado da Saúde do Espírito Santo",
+      "url": "https://saude.es.gov.br/consumo-excessivo-de-acucar-pode-causar-grave",
+      "author": null,
+      "habits": ["Sugar"],
+      "tags": ["overview", "risks", "effects"]
+  },
+  {
+      "id": "65",
+      "title": "Spilling the Beans: How Much Caffeine is Too Much?",
+      "description": "The FDA outlines safe and risky levels of caffeine consumption. Up to 400 mg/day is generally considered safe for healthy adults, while toxic effects including seizures can occur at around 1,200 mg. Pure and highly concentrated caffeine products pose serious health risks, including death. Special caution is advised for pregnant women, adolescents, and those with underlying health conditions.",
+      "language": "en",
+      "estimatedReadingMinutes": 5,
+      "source": "FDA – U.S. Food & Drug Administration",
+      "url": "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much",
+      "author": null,
+      "habits": ["Caffeine"],
+      "tags": ["overview", "risks", "effects"]
+  },
+  {
+      "id": "66",
+      "title": "Caffeine – StatPearls (NIH/NCBI)",
+      "description": "A comprehensive clinical overview of caffeine as the world's most widely consumed psychoactive substance. Covers its mechanism of action as an adenosine receptor antagonist, therapeutic uses, adverse effects at high doses (anxiety, insomnia, tachycardia, arrhythmia), toxicity thresholds, and special populations including children, pregnant women, and those with cardiovascular conditions.",
+      "language": "en",
+      "estimatedReadingMinutes": 10,
+      "source": "NCBI – National Center for Biotechnology Information (NIH)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK519490/",
+      "author": null,
+      "habits": ["Caffeine"],
+      "tags": ["overview", "risks", "effects", "addiction"]
+  },
+  {
+      "id": "67",
+      "title": "Koffein: Wirkung, Risiken und Energy Drinks (BfR)",
+      "description": "Das Bundesinstitut für Risikobewertung (BfR) beantwortet wesentliche Fragen zu Koffein und koffeinhaltigen Lebensmitteln, insbesondere Kaffee, Tee, Energy Drinks und Koffeinpulver. Koffein stimuliert das Herz-Kreislauf- und Nervensystem. In hohen Dosen kann es Nervosität, Schlaflosigkeit, Herzrhythmusstörungen und in Extremfällen den Tod verursachen.",
+      "language": "de",
+      "estimatedReadingMinutes": 7,
+      "source": "BfR – Bundesinstitut für Risikobewertung",
+      "url": "https://www.bfr.bund.de/veroeffentlichung/fragen-und-antworten-zu-koffein-und-koffeinhaltigen-lebensmitteln-einschliesslich-energy-drinks/",
+      "author": null,
+      "habits": ["Caffeine"],
+      "tags": ["overview", "risks", "effects"]
+  },
+  {
+      "id": "68",
+      "title": "Coffein (Koffein): Wirkung und Einsatz",
+      "description": "Das Österreichische Gesundheitsportal informiert über Koffein als vielseitigen Wirkstoff: stimulierend, harntreibend und blutdruckerhöhend. Koffein steigert Aktivität, Stimmung und Konzentration, erweitert Gefäße und Bronchien. Es kommt in Kaffee, Tee, Kakao, Cola und Energy Drinks vor und wird auch medizinisch, z.B. in der Kopfschmerztherapie, eingesetzt.",
+      "language": "de",
+      "estimatedReadingMinutes": 4,
+      "source": "gesundheit.gv.at – Öffentliches Gesundheitsportal Österreich",
+      "url": "https://www.gesundheit.gv.at/lexikon/K/lexikon-coffein.html",
+      "author": null,
+      "habits": ["Caffeine"],
+      "tags": ["overview", "effects"]
+  },
+  {
+      "id": "69",
+      "title": "La caféine : une substance pas si anodine (ANSES)",
+      "description": "L'Agence nationale de sécurité sanitaire (ANSES) analyse les effets de la caféine sur la santé : perturbation du sommeil, anxiété, tachycardie et risques cardiovasculaires. Environ 30 % des adultes français dépassent les seuils associés à des effets indésirables. Une consommation précoce pourrait favoriser des conduites addictives. Des recommandations spécifiques sont formulées pour les enfants, les femmes enceintes et les personnes sensibles.",
+      "language": "fr",
+      "estimatedReadingMinutes": 8,
+      "source": "ANSES – Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail",
+      "url": "https://www.anses.fr/fr/content/la-cafeine-une-substance-pas-si-anodine",
+      "author": null,
+      "habits": ["Caffeine"],
+      "tags": ["overview", "risks", "effects", "addiction"]
+  },
+  {
+      "id": "70",
+      "title": "Bebidas energéticas y cafeína: riesgos para la salud (PNSD)",
+      "description": "El Plan Nacional sobre Drogas del Ministerio de Sanidad de España describe la composición de las bebidas energéticas, principalmente cafeína e hidratos de carbono, y sus riesgos para la salud. Incluye recomendaciones de la AESAN sobre límites de consumo según el peso corporal, advertencias para menores, embarazadas y personas con patologías, y el peligro de combinarlas con alcohol.",
+      "language": "es",
+      "estimatedReadingMinutes": 6,
+      "source": "Ministerio de Sanidad – España (PNSD)",
+      "url": "https://pnsd.sanidad.gob.es/ciudadanos/informacion/bebidasenergeticas/home.htm",
+      "author": null,
+      "habits": ["Caffeine"],
+      "tags": ["overview", "risks", "effects"]
+  },
+  {
+      "id": "71",
+      "title": "Café: saiba quais são os efeitos da cafeína no organismo",
+      "description": "O portal HU Brasil (gov.br) apresenta os efeitos da cafeína no organismo com base em especialistas de hospitais universitários federais. O consumo moderado aumenta alerta, concentração e pode proteger contra demência e doenças hepáticas. O excesso causa insônia, agitação, tremores, ansiedade, refluxo e pode gerar dependência. O limite recomendado é de até 400 mg de cafeína por dia (cerca de 2 a 3 xícaras).",
+      "language": "pt",
+      "estimatedReadingMinutes": 6,
+      "source": "HU Brasil – Hospitais Universitários Federais (gov.br)",
+      "url": "https://www.gov.br/hubrasil/pt-br/comunicacao/noticias/cafe-saiba-quais-sao-os-efeitos-da-cafeina-no-organismo",
+      "author": null,
+      "habits": ["Caffeine"],
+      "tags": ["overview", "risks", "effects", "addiction"]
   }
 ]
